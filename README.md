@@ -16,7 +16,7 @@ CRIADO EM 05/12/20026
 
 - TEMPO DE TRABALHO
 
-1 hora e 25 minutos de tempo decorrido ontem, 5/12 — das 13h50 às 15h15 (horário de Manaus).
+38 minutos e 49 segundos de tempo decorrido.
 
 ==============================================================================================
 
